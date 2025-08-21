@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Video Recorder</title>
+
+</head>
+
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>📹 Video Recorder</h1>
+            <p>Create professional videos.</p>
+        </div>
+
+        <div id="status" class="status" style="display: none;"></div>
+
+        <div class="video-container">
+            <video id="videoPreview" autoplay muted playsinline></video>
+            <div id="videoOverlay" class="video-overlay">
+                <div class="camera-icon">📷</div>
+                <p>Click "Start Camera" to begin</p>
+            </div>
+        </div>
+
+        <div id="recordingIndicator" class="recording-indicator">
+            <div class="recording-dot"></div>
+            <span>Recording</span>
+            <span id="timer" class="timer">00:00</span>
+        </div>
+
+        <div class="controls">
+            <button id="startCamera" class="btn btn-primary">
+                📷 Start Camera
+            </button>
+            <button id="startRecord" class="btn btn-danger" disabled>
+                ⏺️ Start Recording
+            </button>
+            <button id="stopRecord" class="btn btn-success" disabled>
+                ⏹️ Stop Recording
+            </button>
+            <button id="stopCamera" class="btn" disabled>
+                📷 Stop Camera
+            </button>
+        </div>
+
+        <div id="downloadSection" class="download-section">
+            <h3>Recording Complete!</h3>
+            <p>Your video is ready to download and share.</p>
+            <br>
+            <button id="downloadBtn" class="btn btn-success">
+                Download Video
+            </button>
+        </div>
+
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
